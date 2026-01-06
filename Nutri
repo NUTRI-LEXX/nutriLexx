@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="NUTRI LEXX Nutrición Mineral para ganado bovino. Ventas, distribución y franquicias.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NUTRI LEXX® | Nutrición Mineral</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>NUTRI LEXX®</h1>
+<p>Nutrición Mineral Profesional para Ganado</p>
+<a class="btn" href="https://wa.me/5210000000000?text=Quiero%20cotizar%20sales%20minerales">Cotizar por WhatsApp</a>
+</header>
+
+<section>
+<h2>¿Por qué NUTRI LEXX?</h2>
+<ul>
+<li>Mayor engorda y rendimiento</li>
+<li>Fórmulas balanceadas</li>
+<li>Producción nacional</li>
+<li>Modelo franquiciable</li>
+</ul>
+</section>
+
+<section class="cta">
+<a class="btn" href="productos.html">Ver Productos</a>
+<a class="btn secondary" href="franquicia.html">Quiero una Franquicia</a>
+</section>
+
+<footer>© 2026 NUTRI LEXX | Puebla, México</footer>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Pagos</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Pagos</h1></header>
+<p>Puedes pagar mediante:</p>
+<ul>
+<li>Transferencia bancaria</li>
+<li>Mercado Pago</li>
+<li>PayPal (internacional)</li>
+</ul>
+<p>Solicita tu link de pago por WhatsApp.</p>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Productos | NUTRI LEXX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Productos</h1></header>
+
+<section>
+<h2>Sal Mineral Engorda</h2>
+<p>Optimiza la ganancia de peso.</p>
+<p>Presentaciones: 25 kg | 40 kg | Granel</p>
+</section>
+
+<section>
+<h2>Sal Mineral Premium</h2>
+<p>Alto desempeño y absorción.</p>
+<p>Presentaciones: 25 kg | 40 kg | Granel</p>
+</section>
+
+<a class="btn" href="https://wa.me/5210000000000">Comprar por WhatsApp</a>
+</body>
+</html>
+
+
+body{font-family:Arial;margin:0;background:#f4f4f4}
+header{background:#1f7a3a;color:#fff;padding:40px;text-align:center}
+section{padding:20px}
+.btn{display:inline-block;margin:10px;background:#ffd700;padding:12px 20px;color:#000;text-decoration:none;font-weight:bold}
+.secondary{background:#fff}
+footer{background:#333;color:#fff;text-align:center;padding:12px}
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Franquicia | NUTRI LEXX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Franquicia NUTRI LEXX</h1></header>
+<section>
+<ul>
+<li>Marca registrada</li>
+<li>Manual operativo completo</li>
+<li>Proveedores certificados</li>
+<li>Alta rentabilidad</li>
+</ul>
+<a class="btn" href="https://wa.me/5210000000000?text=Quiero%20informes%20de%20franquicia">Solicitar Información</a>
+</section>
+</body>
+</html>
